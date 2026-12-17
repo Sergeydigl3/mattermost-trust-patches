@@ -38,4 +38,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Mattermost Trust Patches by Sergeydigl3 are licensed under the [GNU General Public License v3.0](LICENSE)
